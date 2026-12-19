@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Java
+*.class
+out/
+bin/
+target/
+
+# VS Code settings (optional)
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
